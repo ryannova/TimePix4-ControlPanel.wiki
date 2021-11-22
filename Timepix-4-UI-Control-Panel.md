@@ -1,0 +1,1 @@
+The Timepix 4 Control Panel consist of the main front facing UI element for the Timepix 4 chip. This wiki is the documentation of the software UI elements and utilities for communicating with the chip.
